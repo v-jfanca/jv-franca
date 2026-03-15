@@ -55,7 +55,7 @@ I enjoy working on security hardening, identity infrastructure, virtualization p
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/SEU-LINKEDIN
+- 💼 LinkedIn: https://www.linkedin.com/in/joao-victor-alves-franca/
 - 🌍 Location: Brazil 🇧🇷
 
 ---
