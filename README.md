@@ -27,6 +27,16 @@ I enjoy working on security hardening, identity infrastructure, virtualization p
 - Hyper-V
 - System Center Virtual Machine Manager (SCVMM)
 
+### ☁️ Virtualization & Management
+- Hyper-V
+- System Center Virtual Machine Manager (SCVMM)
+
+### ⚙️ Automation & Scripting
+- PowerShell for administration and automation
+- Identity and security automation scripts
+- Windows Server and Active Directory automation
+- Data collection and reporting scripts
+
 ---
 
 ## 🔐 Areas of Focus
